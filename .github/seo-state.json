@@ -1,0 +1,22 @@
+{
+  "index.html": {
+    "sha256": "51a0cde1047194d3f9c5cb8637aa05361ac4d21248f07c0763089866dbecb5f2",
+    "lastmod": "2026-12-11"
+  },
+  "en.html": {
+    "sha256": "7379f60e3aadbe3a47ae5f8233b9f510335dde7622b68902fc1076984a1815a7",
+    "lastmod": "2026-12-11"
+  },
+  "fr.html": {
+    "sha256": "caf0d6c23eb75176766134438a5597eec517c9d41a5ed6cb5d15f7fcfde917c2",
+    "lastmod": "2026-12-11"
+  },
+  "es.html": {
+    "sha256": "2ec9d0ff88cd479306dd2f0b1db89c05637b2d76beb1e59df840940ca0661fc2",
+    "lastmod": "2026-12-11"
+  },
+  "zh.html": {
+    "sha256": "fa3db8628b4df528871854cc8c80f0de010c53fd5788e2e4277b4ac1ec12e1ec",
+    "lastmod": "2026-12-11"
+  }
+}
